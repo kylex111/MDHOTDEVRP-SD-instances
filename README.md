@@ -32,7 +32,7 @@ The `Type` column uses the following labels:
 
 ## Instance Files
 
-The repository contains the following 25 instance files:
+The repository contains the following 26 instance files:
 
 ```text
 c103_21.txt
@@ -53,6 +53,7 @@ r203_21.txt
 r205_21.txt
 r206_21.txt
 r208_21.txt
+r109_21.txt
 
 rc103_21.txt
 rc105_21.txt
@@ -159,9 +160,11 @@ The sensitivity analysis of the RA-related charging thresholds uses:
 
 ```text
 c109_21.txt
+r109_21.txt
+rc108_21.txt
 ```
 
-This instance is used to evaluate different combinations of:
+These instances are used to evaluate different combinations of:
 
 ```text
 (RA_safe, RA_risk)
